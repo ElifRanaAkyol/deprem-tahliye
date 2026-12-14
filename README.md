@@ -49,6 +49,27 @@ Deprem sonrasında meydana gelebilecek yol kapanmalarının toplanma alanlarına
 7. Yol kapanması durumunda ilgili kenarlar graf yapısından çıkarılır.
 8. Güzergâh değişen yol ağına göre yeniden hesaplanır.
 
+
+## Uygulama Ekran Görüntüleri
+
+### Ana Ekran
+
+![Ana ekran](screenshots/main-page.png)
+
+### Tahliye Rotası
+
+![Tahliye rotası](screenshots/route.png)
+
+### Yol Kapanması ve Alternatif Güzergâh
+
+![Alternatif rota](screenshots/alternative-route.png)
+
+### QGIS Veri Katmanları
+
+![QGIS katmanları](screenshots/qgis.png)
+
+
+
 ## Projenin Farklılığı
 
 Uygulama, standart toplanma alanı sorgulama sistemlerinden farklı olarak yol kapanmalarının ulaşım ağı üzerindeki etkisini simüle etmektedir.
