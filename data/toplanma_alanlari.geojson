@@ -1,0 +1,294 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Adapazari Acil Durum Kullanim Alani",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "ADAPAZARI",
+        "mahalle": "MİTHATPAŞA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.38298841475949,
+          40.75977724843819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Adapazari Acil Durum Kullanim Alani",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "ADAPAZARI",
+        "mahalle": "MİTHATPAŞA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.38459369221588,
+          40.76637836354281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 43,
+        "name": "Serdivan Çadirkent Alani",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "SERDİVAN",
+        "mahalle": "İSTİKLAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.35350470130622,
+          40.77156730785085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 120,
+        "name": "Köprübaşi Afet Toplanma Alani (Park)",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "SERDİVAN",
+        "mahalle": "KÖPRÜBAŞI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.36395244927363,
+          40.78889794772353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 121,
+        "name": "Bahçelievler2 Afet Toplanma Alani",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "SERDİVAN",
+        "mahalle": "BAHÇELİEVLER"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.35623756046956,
+          40.76291051683285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 124,
+        "name": "İstiklal1 Afet Toplanma Alani",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "SERDİVAN",
+        "mahalle": "İSTİKLAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.35505527207963,
+          40.77317005042772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 125,
+        "name": "İstiklal2 Afet Toplanma Alani",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "SERDİVAN",
+        "mahalle": "İSTİKLAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.36852009761812,
+          40.76843126606104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 283,
+        "name": "Kemalpaşa 1 Afet Toplanma Alani",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "SERDİVAN",
+        "mahalle": "KEMALPAŞA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.35977385538119,
+          40.77544940934585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 305,
+        "name": "Mithatpaşa (27 Nolu)\tMithatpaşa Orta Okulu",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "ADAPAZARI",
+        "mahalle": "MİTHATPAŞA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.37694602047855,
+          40.75623642647709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 314,
+        "name": "Şeker (62 Nolu)\tPark",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "ADAPAZARI",
+        "mahalle": "ŞEKER"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.38588984134781,
+          40.77994397410801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 315,
+        "name": "Şeker (63 Nolu)\tTürk-Iş Okulu",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "ADAPAZARI",
+        "mahalle": "ŞEKER"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.38639946141153,
+          40.78044157527394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 317,
+        "name": "Şeker (65 Nolu)\tPark",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "ADAPAZARI",
+        "mahalle": "ŞEKER"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.38450313899076,
+          40.78345350498176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 426,
+        "name": "Hızırtepe (19 Nolu)\tSentetik Saha",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "ADAPAZARI",
+        "mahalle": "HIZIRTEPE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.38482650966374,
+          40.75393816864127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 427,
+        "name": "Hızırtepe (20 Nolu)\tDudayev Parkı",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "ADAPAZARI",
+        "mahalle": "HIZIRTEPE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.38397088517885,
+          40.75405195087899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 428,
+        "name": "Mithatpaşa (22 Nolu)\tHalı Saha",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "ADAPAZARI",
+        "mahalle": "MİTHATPAŞA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.38178756727207,
+          40.75506379154993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 430,
+        "name": "Mithatpaşa (26 Nolu)\tŞehit Ahmet Akyol Okulu",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "ADAPAZARI",
+        "mahalle": "MİTHATPAŞA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.37637470987949,
+          40.75559235683848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 431,
+        "name": "Şirinevler (28 Nolu)\tPark",
+        "source": "Sakarya Büyükşehir Belediyesi",
+        "ilce": "ADAPAZARI",
+        "mahalle": "ŞİRİNEVLER"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.38623735072794,
+          40.76081126274159
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Flask>=3,<4
+osmnx>=2,<3
+networkx>=3,<4
+geopandas>=1,<2
+scikit-learn>=1,<2

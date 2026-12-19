@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Cache
+cache/
+.pytest_cache/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.log
+*.tmp
+
+# QGIS Backup Files
+*.qgz~
+*.qgs~

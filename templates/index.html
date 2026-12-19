@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Serdivan Tahliye Sistemi</title>
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <link rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}?v=10">
+
+</head>
+
+<body>
+
+    <header>
+
+        <small>CBS TASARIM PROJESİ</small>
+
+        <h1>Serdivan Tahliye</h1>
+
+        <p>Toplanma alanı ve dinamik yaya rotası</p>
+
+    </header>
+
+        <button id="togglePanel"
+            class="panel-toggle"
+            type="button"
+            aria-controls="controlPanel"
+            aria-expanded="true">
+
+        <span>Tahliye Kontrol Paneli</span>
+
+        <span id="panelArrow">▲</span>
+
+    </button>
+
+    <main>
+
+        <aside id="controlPanel">
+
+            <p class="info">
+                Toplanma alanları belediye verilerinden,
+                yol ağı OpenStreetMap üzerinden elde edilmiştir.
+                Yol kapanmaları simülasyon amaçlıdır.
+                Rotaların afet sonrası güvenliği doğrulanmamıştır.
+            </p>
+
+            <h2>1. Başlangıç Konumu</h2>
+
+            <button id="locate">
+                Konumumu Bul
+            </button>
+
+            <button id="pick">
+                Haritadan Konum Seç
+            </button>
+
+            <h2>2. Güzergâh</h2>
+
+            <button id="route">
+                En Yakın Erişilebilir Alanı Bul
+            </button>
+
+            <section id="result" aria-live="polite">
+                Başlangıç konumu seçin.
+            </section>
+
+            <h2>3. Yol Kapanma Simülasyonu</h2>
+
+            <button id="closeMode">
+                Yol Kapatma Modunu Aç
+            </button>
+
+            <button id="reset">
+                Tüm Yolları Aç
+            </button>
+
+            <p id="count">
+                Kapalı yol: 0
+            </p>
+
+        
+
+        </aside>
+
+        <div id="map"></div>
+
+    </main>
+
+    <script
+        src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+    </script>
+
+    <script
+        src="{{ url_for('static', filename='script.js') }}?v=10">
+    </script>
+    <script src="{{ url_for('static', filename='hizli-tahliye.js') }}"></script>
+
+</body>
+
+</html>
